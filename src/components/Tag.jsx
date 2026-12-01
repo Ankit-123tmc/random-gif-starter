@@ -36,10 +36,6 @@ const Tag = () => {
     const {gif, loading , fetchGif} = useGif(tag);
 
 
-    function clickHandler(tag) {
-        fetchGif();
-    }
-
 
     
   return (
@@ -60,7 +56,7 @@ const Tag = () => {
         />
 
 
-        <button onClick={clickHandler}
+        <button onClick={() => fetchGif()}
         className="w-10/12 bg-yellow-200 text-lg py-2 rounded-lg mb-[20px]"
         >
             Generate
